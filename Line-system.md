@@ -1,0 +1,1 @@
+Steele looks at the heroic line (10 syllable lines). Argues that there are 5 bars, with a half bar at the beginning (arsis) and end (thesis). Sometimes, the half bar will need to be complete. 
